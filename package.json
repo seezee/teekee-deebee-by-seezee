@@ -44,7 +44,7 @@
     "path": "^0.12.7",
     "prettier": "^3.10.1",
     "rimraf": "^6.1.4",
-    "terser": "^5.51.2"
+    "terser": "^5.51.4"
   },
   "browserslist": {
     "production": [
