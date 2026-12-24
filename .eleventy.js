@@ -14,7 +14,7 @@ import mdFN                        from 'markdown-it-footnote';
 import { minify }                  from 'terser';
 import outdent                     from 'outdent';
 import path                        from 'path';
-import pluginRss                   from '@11ty/eleventy-plugin-rss';
+import { feedPlugin }               from '@11ty/eleventy-plugin-rss';
 import pluginSEO                   from 'eleventy-plugin-seo';
 import pluginGitCommitDate         from 'eleventy-plugin-git-commit-date';
 // Next 2 constants for JS bundling browser targets
@@ -172,7 +172,7 @@ export default async function(eleventyConfig) {
     return outdent`${picture}`;
   };
   // RSS Feed
-  eleventyConfig.addPlugin(pluginRss, {
+  eleventyConfig.addPlugin(feedPlugin, {
     type: `atom`,
     outputPath: `/feed.xml`,
     collection: {
